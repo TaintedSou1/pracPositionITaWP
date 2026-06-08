@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Лабораторная работа №10 | Вариант 2 — Страница 2: Тег &lt;a&gt;</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site-container">
+    <div class="top-menu">
+        <ul>
+            <li><a href="index.html" class="active">📘 Страница 2: Тег &lt;a&gt;</a></li>
+            <li><a href="page4.html">📖 Страница 4: Margin & блочная модель</a></li>
+        </ul>
+    </div>
+
+    <div class="content-wrapper" style="position: relative;">
+        <div class="ad-block">
+            <h4> Супер-курс!</h4>
+            <p>Освой CSS позиционирование за 3 дня! <br> Скидка 40% по промокоду <strong>LAYOUT24</strong></p>
+            <button onclick="alert('Спасибо за интерес! Переходите к обучению')">Узнать →</button>
+            <div style="font-size:10px; margin-top:8px;">* предложение ограничено</div>
+        </div>
+
+        <div class="main-content-offset">
+            <h1> Тег &lt;a&gt; — главный элемент ссылок</h1>
+            
+            <div class="single-column clearfix">
+                <div class="figure-left">
+                    <div style="background: #fff0d4; text-align:center; padding:10px; border-radius: 16px;">
+                        <span style="font-size: 3rem;">🔗 &lt;a&gt;</span>
+                        <div style="font-weight:bold;">href="https://..."</div>
+                        <div class="fig-caption">Рис. Атрибуты тега ссылки</div>
+                    </div>
+                </div>
+                <p><strong>Тег &lt;a&gt;</strong> является одним из важнейших элементов HTML и предназначен для создания гиперссылок. 
+                В зависимости от присутствия атрибутов <code>name</code> или <code>href</code> тег устанавливает ссылку или якорь. 
+                Якорь — это закладка внутри страницы, на которую можно указать в качестве цели ссылки.</p>
+                <p>Для создания ссылки необходимо сообщить браузеру адрес документа. В качестве значения атрибута <code>href</code> используется URL. 
+                Адрес ссылки может быть абсолютным и относительным. Абсолютные адреса работают везде и всюду, относительные строятся относительно текущего документа или корня сайта.</p>
+            </div>
+
+            <h2>Основные атрибуты &lt;a&gt;</h2>
+            <ul class="attr-list">
+                <li><strong>href</strong> — адрес перехода</li>
+                <li><strong>target</strong> — окно открытия (_blank, _self)</li>
+                <li><strong>download</strong> — скачивание файла</li>
+                <li><strong>rel</strong> — отношения с текущим документом</li>
+                <li><strong>hreflang</strong> — язык ресурса</li>
+                <li><strong>type</strong> — MIME-тип</li>
+                <li><strong>title</strong> — всплывающая подсказка</li>
+                <li><strong>tabindex</strong> — навигация по Tab</li>
+            </ul>
+
+            <h3>Поддержка браузерами</h3>
+            <table class="support-table">
+                <thead>
+                    <tr><th>IE</th><th>Chrome</th><th>Opera</th><th>Safari</th><th>Firefox</th><th>Android</th><th>iOS</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1.0+</td><td>1.0+</td><td>2.1+</td><td>1.0+</td><td>1.0+</td><td>1.0+</td><td>1.0+</td></tr>
+                </tbody>
+            </table>
+
+            <!-- Демонстрация relative -->
+            <div class="relative-demo">
+                💡 <strong>Пример относительного позиционирования (relative):</strong> этот блок смещен на 15px вправо и на 5px вниз относительно своего нормального положения.
+            </div>
+            
+            <p>Также тег &lt;a&gt; может применяться для создания навигационных меню, что демонстрирует наше меню выше. При наведении на пункты меню они увеличиваются, меняют цвет и перекрывают соседние за счет z-index.</p>
+            <p><em>Интересный факт:</em> c помощью псевдоклассов :hover, :active можно стилизовать ссылки под любые задачи.</p>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Лабораторная работа №10 — CSS Позиционирование | Вариант 2: обтекание слева ✅ | Страница 2: Тег &lt;a&gt;
+    </footer>
+</div>
+
+<div class="fixed-scroll" onclick="window.scrollTo({top:0, behavior:'smooth'});">
+    ↑ Наверх (fixed)
+</div>
+
+</body>
+</html>

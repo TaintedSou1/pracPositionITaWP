@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    color: #1e2a3a;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.site-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.top-menu {
+    background: #1e466e;
+    padding: 0 20px;
+    position: relative;
+    z-index: 20;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.top-menu ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+}
+
+.top-menu li {
+    position: relative;
+    list-style: none;
+}
+
+.top-menu li a {
+    display: block;
+    padding: 14px 24px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    background: transparent;
+    border-radius: 12px 12px 0 0;
+}
+
+.top-menu li a:hover {
+    background: #ffb347;
+    color: #1e2a3a;
+    transform: scale(1.08);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 30;
+    border-radius: 16px;
+}
+
+.top-menu li a.active {
+    background: #ff9f2e;
+    color: #1e2a3a;
+    box-shadow: inset 0 -2px 0 white;
+}
+
+.content-wrapper {
+    padding: 30px 35px;
+    position: relative;
+    min-height: 75vh;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    color: #1e466e;
+    border-left: 6px solid #ff9f2e;
+    padding-left: 18px;
+}
+
+h2 {
+    font-size: 1.6rem;
+    margin: 1rem 0 0.8rem;
+    color: #2c5a7a;
+}
+
+h3 {
+    margin: 1rem 0 0.5rem;
+    color: #3a6b4b;
+}
+
+/* ОБТЕКАНИЕ РИСУНКА СЛЕВА */
+.figure-left {
+    float: left;
+    margin: 0 20px 15px 0;
+    max-width: 280px;
+    width: 40%;
+    min-width: 160px;
+    border-radius: 20px;
+    background: #fef5e7;
+    padding: 8px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.figure-left img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+
+.fig-caption {
+    font-size: 0.8rem;
+    text-align: center;
+    background: #ffefcf;
+    padding: 5px;
+    border-radius: 0 0 12px 12px;
+}
+
+.single-column {
+    text-align: justify;
+}
+
+.support-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.support-table th, .support-table td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+.support-table th {
+    background: #d9e6f2;
+    font-weight: 700;
+}
+
+/* атрибуты списком */
+.attr-list {
+    columns: 2;
+    column-gap: 30px;
+    background: #f8fafc;
+    padding: 15px 20px;
+    border-radius: 20px;
+    margin: 15px 0;
+}
+
+.attr-list li {
+    margin-left: 25px;
+    line-height: 1.6;
+}
+
+/* РЕКЛАМНЫЙ БЛОК (absolute - слева) */
+.ad-block {
+    position: absolute;
+    left: 15px;
+    top: 80px;
+    width: 200px;
+    background: linear-gradient(145deg, #ffd89b, #c7e9fb);
+    border: 2px solid #ff8c42;
+    border-radius: 28px;
+    padding: 15px 12px;
+    text-align: center;
+    box-shadow: 12px 12px 20px rgba(0,0,0,0.2);
+    z-index: 15;
+    transition: all 0.2s;
+}
+
+.main-content-offset {
+    margin-left: 230px;
+}
+
+@media (max-width: 780px) {
+    .ad-block {
+        position: relative;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .main-content-offset {
+        margin-left: 0;
+    }
+    .content-wrapper {
+        padding: 20px;
+    }
+}
+
+.ad-block h4 {
+    color: #b64926;
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+}
+
+.ad-block p {
+    font-size: 0.9rem;
+    margin: 10px 0;
+}
+
+.ad-block button {
+    background: #ff8c42;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+/* relative позиционирование */
+.relative-demo {
+    position: relative;
+    top: 5px;
+    left: 15px;
+    background: #eef4ff;
+    padding: 10px 15px;
+    border-left: 6px solid #2b6a9f;
+    margin: 20px 0;
+    transition: 0.2s;
+}
+
+/* fixed кнопка */
+.fixed-scroll {
+    position: fixed;
+    bottom: 30px;
+    right: 20px;
+    background: #1e466e;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: 0.2s;
+    font-size: 14px;
+}
+
+.fixed-scroll:hover {
+    background: #ff9f2e;
+    transform: scale(1.05);
+}
+
+footer {
+    background: #e2e8f0;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.8rem;
+    margin-top: 40px;
+    border-top: 1px solid #cbd5e1;
+}
+
+/* стили для страницы 4 (Margin) */
+.box-model-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.code-block {
+    background: #1e2a3a;
+    color: #e2e8f0;
+    padding: 12px 18px;
+    border-radius: 16px;
+    font-family: monospace;
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}

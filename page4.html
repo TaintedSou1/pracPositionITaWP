@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Лабораторная работа №10 | Вариант 2 — Страница 4: Margin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site-container">
+    <div class="top-menu">
+        <ul>
+            <li><a href="index.html"> Страница 2: Тег &lt;a&gt;</a></li>
+            <li><a href="page4.html" class="active"> Страница 4: Margin & блочная модель</a></li>
+        </ul>
+    </div>
+
+    <div class="content-wrapper" style="position: relative;">
+        <div class="ad-block">
+            <h4>🔥 Супер-курс!</h4>
+            <p>Освой CSS позиционирование за 3 дня! <br> Скидка 40% по промокоду <strong>LAYOUT24</strong></p>
+            <button onclick="alert('Спасибо за интерес! Переходите к обучению')">Узнать →</button>
+            <div style="font-size:10px; margin-top:8px;">* предложение ограничено</div>
+        </div>
+
+        <div class="main-content-offset">
+            <h1>📦 CSS свойство margin</h1>
+            
+            <div class="single-column clearfix">
+                <div class="figure-left">
+                    <div style="background:#e9ecef; border-radius:16px; padding:12px; text-align:center;">
+                        <span style="font-size:2.5rem;">📐 margin</span>
+                        <div class="fig-caption">Внешние отступы</div>
+                    </div>
+                </div>
+                <p><strong>Margin</strong> задаёт поля (внешние отступы элемента) — отступы от внешней границы элемента до родительского контейнера или соседних элементов. 
+                Строчные элементы реагируют только на горизонтальные отступы. Возможно использование одного, двух, трёх или четырёх значений.</p>
+                <p>Пример записи: <code>margin: 10px 20px 15px 5px;</code> — верхнее, правое, нижнее, левое поля. Значение <strong>auto</strong> позволяет браузеру автоматически рассчитать отступы, часто используется для центрирования блочных элементов.</p>
+                <p>Текст красиво обтекает изображение слева — это реализация требования "обтекание рисунка слева" из варианта 2.</p>
+            </div>
+
+            <h3>Блочная модель CSS</h3>
+            <div style="background: #fef3e2; padding: 12px; border-radius: 20px; margin: 15px 0;">
+                <img class="box-model-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='180' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23f0e6d2'/%3E%3Crect x='50' y='30' width='300' height='120' fill='%23ffd966' stroke='%23845a2c' stroke-width='2'/%3E%3Ctext x='130' y='85' fill='%23333333' font-size='12'%3EMargin (внешний отступ)%3C/text%3E%3C/svg%3E" alt="margin schema">
+                <div class="fig-caption" style="background: #f4e5c7;">Рис. 1 — Блочная модель: margin, border, padding, content</div>
+            </div>
+            
+            <div class="code-block">
+            <br>
+                .block { margin: 20px auto; }  /* центрирование */<br>
+                .inline { margin: 0 15px; }    /* горизонтальные поля */
+            </div>
+            
+            <p>margin не наследуется, применяется ко всем элементам. Важно знать про схлопывание вертикальных отступов между блоками.</p>
+
+            <div style="position: relative; min-height: 80px; margin: 25px 0; background: #f5f5f5; padding: 15px; border-radius: 16px;">
+                <div style="position: absolute; right: 10px; bottom: 10px; background: #ffcf9a; padding: 6px 12px; border-radius: 30px; font-size:0.7rem; z-index: 10;">
+                     Абсолютный элемент
+                </div>
+                <p><strong>Абсолютное позиционирование (absolute):</strong> желтый уголок привязан к этому серому блоку (который имеет <code>position: relative</code>).</p>
+            </div>
+
+            <div class="relative-demo" style="background:#d9f0ec;">
+                <strong>Все типы позиционирования на странице:</strong><br>
+                • static — значение по умолчанию<br>
+                • relative — этот блок смещен на 15px вправо<br>
+                • absolute — рекламный блок слева + желтый уголок<br>
+                • fixed — кнопка "Наверх" внизу справа<br>
+                • float — обтекание рисунка текстом
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Лабораторная работа №10 — CSS Позиционирование | Вариант 2: обтекание слева ✅ | Страница 4: CSS margin
+    </footer>
+</div>
+
+<div class="fixed-scroll" onclick="window.scrollTo({top:0, behavior:'smooth'});">
+    ↑ Наверх (fixed)
+</div>
+
+</body>
+</html>
